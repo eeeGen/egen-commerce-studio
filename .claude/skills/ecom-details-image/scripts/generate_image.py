@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
-"""统一图像生成脚本，同时兼容 OpenAI 同步 API 和 apimart.ai 异步 API。
+"""外部 API fallback 图像生成脚本。
+
+Codex 默认应使用内置 Image Gen 通道，不需要 API key。本脚本只用于用户
+明确要求 CLI、apimart 或 OpenAI 兼容 API 工作流时，兼容 OpenAI 同步 API
+和 apimart.ai 异步 API。
 
 自动检测模式：
   - 基础 URL 包含 "apimart" → 异步轮询模式
   - 其他 → OpenAI 同步模式
   - 也可通过 --mode sync|async 强制指定
 
-配置来自环境变量或 .env 文件：
+fallback 配置来自环境变量或 .env 文件：
 - IMG_BASE_URL: API 根地址
 - IMG_MODEL: 图片模型名
 - IMG_API_KEY: API key
@@ -394,7 +398,7 @@ def _suffix_from_url(url: str, fallback: str) -> str:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="统一图像生成脚本，自动兼容 OpenAI 同步 API 和 apimart.ai 异步 API。"
+        description="外部 API fallback 图像生成脚本；Codex 默认请使用内置 Image Gen。"
     )
     prompt_group = parser.add_mutually_exclusive_group(required=True)
     prompt_group.add_argument("--prompt", help="直接传入图片生成 Prompt。")

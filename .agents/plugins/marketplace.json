@@ -1,0 +1,21 @@
+{
+  "name": "egen-commerce-studio",
+  "interface": {
+    "displayName": "eGen Commerce Studio"
+  },
+  "plugins": [
+    {
+      "name": "egen-commerce-studio",
+      "description": "Codex-first ecommerce visual studio for product hero images, PDP image packs, ads, and campaign-consistent prompts.",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

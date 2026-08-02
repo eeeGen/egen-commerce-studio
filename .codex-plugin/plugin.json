@@ -1,0 +1,39 @@
+{
+  "name": "egen-commerce-studio",
+  "version": "0.1.0",
+  "description": "Codex-first ecommerce visual studio for product hero images, PDP image packs, ads, and campaign-consistent prompts.",
+  "author": {
+    "name": "eGen",
+    "email": "egenwuu@gmail.com",
+    "url": "https://github.com/eeeGen"
+  },
+  "homepage": "https://github.com/eeeGen/egen-commerce-studio",
+  "repository": "https://github.com/eeeGen/egen-commerce-studio",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "ecommerce",
+    "image-generation",
+    "product-images",
+    "pdp"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "eGen Commerce Studio",
+    "shortDescription": "Codex-first ecommerce image prompts and product visual packs.",
+    "longDescription": "Create ecommerce product hero images, PDP detail image packs, ads, social visuals, and campaign-consistent image prompts. Uses Codex built-in Image Gen by default and keeps external API scripts as an explicit fallback.",
+    "developerName": "eGen",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/eeeGen/egen-commerce-studio",
+    "defaultPrompt": [
+      "Create an Amazon PDP image pack for this product.",
+      "Design product hero images with a campaign style lock.",
+      "Write ecommerce image prompts without generating images."
+    ],
+    "brandColor": "#2563EB"
+  }
+}
